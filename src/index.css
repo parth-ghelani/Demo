@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-red: #E50914;
+  --color-brand-yellow: #F5C518;
+  --color-bg-dark: #121212;
+  --color-bg-card: #1E1E1E;
+}
+
+@layer base {
+  body {
+    @apply bg-bg-dark text-white font-sans antialiased m-0 p-0;
+  }
+}
